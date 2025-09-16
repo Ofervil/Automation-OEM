@@ -1,0 +1,37 @@
+# Python bytecode ve cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Log files
+*.log
+testLogs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Pipenv
+Pipfile.lock
+
+# Pytest cache
+.pytest_cache/
+
+# Mypy cache
+.mypy_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/

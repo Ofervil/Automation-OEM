@@ -1,0 +1,320 @@
+{
+    "IncludeInBuild": true,
+    "CustomerID": "Standard",
+    "CompileDirectives": {
+      "SUPPRESSLICENCEEXPIRY": false
+    },
+    "SupportedPrinters": [
+      {
+        "CILFRange": "Gx-Series",
+        "DisplayRange": "Gx-Series",
+        "Model": [
+          {
+            "CILFModel": "OEM",
+            "DisplayModel": "OEM"
+          },
+          {
+            "CILFModel": "Gx150i",
+            "DisplayModel": "Gx150i"
+          },
+          {
+            "CILFModel": "Gx350i",
+            "DisplayModel": "Gx350i"
+          }
+        ]
+      },
+      {
+        "CILFRange": "M-Series",
+        "DisplayRange": "M-Series",
+        "Model": [
+          {
+            "CILFModel": "M230i 12",
+            "DisplayModel": "M-Series 12 dot (300 dpi)"
+          },
+          {
+            "CILFModel": "M200 8",
+            "DisplayModel": "M-Series 8 dot (200 dpi)"
+          }
+        ]
+      },
+      {
+        "CILFRange": "WindowsSeries",
+        "DisplayRange": "WindowsSeries",
+        "Model": [
+          {
+            "CILFModel": "WindowsSeries",
+            "DisplayModel": "WindowsSeries"
+          }
+        ]
+      },
+      {
+        "CILFRange": "Cx-Series",
+        "DisplayRange": "Cx-Series",
+        "Model": [
+          {
+            "CILFModel": "Cx150i",
+            "DisplayModel": "Cx150i"
+          },
+          {
+            "CILFModel": "Cx350i",
+            "DisplayModel": "Cx350i"
+          }
+        ]
+      },
+      {
+        "CILFRange": "K-Series",
+        "DisplayRange": "K-Series",
+        "Model": [
+          {
+            "CILFModel": "K300",
+            "DisplayModel": "K300"
+          }
+        ]
+      },
+      {
+        "CILFRange": "Ax-Series",
+        "DisplayRange": "Ax-Series",
+        "Model": [
+          {
+            "CILFModel": "Ax150i",
+            "DisplayModel": "Ax150i"
+          },
+          {
+            "CILFModel": "Ax350i",
+            "DisplayModel": "Ax350i"
+          },
+          {
+            "CILFModel": "Ax350i Duo",
+            "DisplayModel": "Ax350i Duo"
+          },
+          {
+            "CILFModel": "Ax550i",
+            "DisplayModel": "Ax550i"
+          },
+          {
+            "CILFModel": "Ax550i Duo",
+            "DisplayModel": "Ax550i Duo"
+          }
+        ]
+      },
+      {
+        "CILFRange": "D-Series",
+        "DisplayRange": "D-Series",
+        "Model": [
+          {
+            "CILFModel": "D120i 8",
+            "DisplayModel": "D120i 8"
+          },
+          {
+            "CILFModel": "D320i 8",
+            "DisplayModel": "D320i 8"
+          },
+          {
+            "CILFModel": "D620i 8",
+            "DisplayModel": "D620i 8"
+          },
+          {
+            "CILFModel": "D1020i 10",
+            "DisplayModel": "D1020i 10"
+          }
+        ]
+      },
+      {
+        "CILFRange": "Dx-Series",
+        "DisplayRange": "Dx-Series",
+        "Model": [
+          {
+            "CILFModel": "Dx260i HS",
+            "DisplayModel": "Dx260i HS"
+          },
+          {
+            "CILFModel": "Dx260i LF",
+            "DisplayModel": "Dx260i LF"
+          },
+          {
+            "CILFModel": "Dx360i HS",
+            "DisplayModel": "Dx360i HS"
+          },
+          {
+            "CILFModel": "Dx360i LF",
+            "DisplayModel": "Dx360i LF"
+          },
+          {
+            "CILFModel": "Dx660i HS",
+            "DisplayModel": "Dx660i HS"
+          },
+          {
+            "CILFModel": "Dx660i LF",
+            "DisplayModel": "Dx660i LF"
+          },
+          {
+            "CILFModel": "Dx1060i HS",
+            "DisplayModel": "Dx1060i HS"
+          },
+          {
+            "CILFModel": "Dx1060i LF",
+            "DisplayModel": "Dx1060i LF"
+          }
+        ]
+      },
+      {
+        "CILFRange": "F-Series",
+        "DisplayRange": "F-Series",
+        "Model": [
+          {
+            "CILFModel": "F220i 10",
+            "DisplayModel": "F220i 10"
+          },
+          {
+            "CILFModel": "F221i CP 10",
+            "DisplayModel": "F221i CP 10"
+          },
+          {
+            "CILFModel": "F221i EP 10",
+            "DisplayModel": "F221i EP 10"
+          },
+          {
+            "CILFModel": "F230i CP 10",
+            "DisplayModel": "F230i CP 10"
+          },
+          {
+            "CILFModel": "F230i CP Velocity 10",
+            "DisplayModel": "F230i CP Velocity 10"
+          },
+          {
+            "CILFModel": "F230i EP 10",
+            "DisplayModel": "F230i EP 10"
+          },
+          {
+            "CILFModel": "F230i EP Velocity 10",
+            "DisplayModel": "F230i EP Velocity 10"
+          },
+          {
+            "CILFModel": "F320i CP 10",
+            "DisplayModel": "F320i CP 10"
+          },
+          {
+            "CILFModel": "F330i CP 10",
+            "DisplayModel": "F330i CP 10"
+          },
+          {
+            "CILFModel": "F330i CP Velocity 10",
+            "DisplayModel": "F330i CP Velocity 10"
+          },
+          {
+            "CILFModel": "F520i 10",
+            "DisplayModel": "F520i 10"
+          },
+          {
+            "CILFModel": "F520i CP 10",
+            "DisplayModel": "F520i CP 10"
+          },
+          {
+            "CILFModel": "F520i EP 10",
+            "DisplayModel": "F520i EP 10"
+          },
+          {
+            "CILFModel": "F530i CP 10",
+            "DisplayModel": "F530i CP 10"
+          },
+          {
+            "CILFModel": "F530i CP Velocity 10",
+            "DisplayModel": "F530i CP Velocity 10"
+          },
+          {
+            "CILFModel": "F530i EP Velocity 10",
+            "DisplayModel": "F530i EP Velocity 10"
+          },
+          {
+            "CILFModel": "F720i 10",
+            "DisplayModel": "F720i 10"
+          },
+          {
+            "CILFModel": "F720i CP 10",
+            "DisplayModel": "F720i CP 10"
+          },
+          {
+            "CILFModel": "F720i EP 10",
+            "DisplayModel": "F720i EP 10"
+          }
+        ]
+      },
+      {
+        "CILFRange": "Vx-Series",
+        "DisplayRange": "Vx-Series",
+        "Model": [
+          {
+            "CILFModel": "Vx50i CM",
+            "DisplayModel": "Vx50i CM"
+          },
+          {
+            "CILFModel": "Vx50i IM",
+            "DisplayModel": "Vx50i IM"
+          },
+          {
+            "CILFModel": "Vx150i-32mm CM",
+            "DisplayModel": "Vx150i-32mm CM"
+          },
+          {
+            "CILFModel": "Vx150i-32mm IM",
+            "DisplayModel": "Vx150i-32mm IM"
+          },
+          {
+            "CILFModel": "Vx150i-53mm CM",
+            "DisplayModel": "Vx150i-53mm CM"
+          },
+          {
+            "CILFModel": "Vx150i-53mm IM",
+            "DisplayModel": "Vx150i-53mm IM"
+          },
+          {
+            "CILFModel": "Vx350i-53mm CM",
+            "DisplayModel": "Vx350i-53mm CM"
+          },
+          {
+            "CILFModel": "Vx350i-53mm IM",
+            "DisplayModel": "Vx350i-53mm IM"
+          }
+        ]
+      },
+      {
+        "CILFRange": "V-Series",
+        "DisplayRange": "V-Series",
+        "Model": [
+          {
+            "CILFModel": "V320i-5 CM",
+            "DisplayModel": "V320i-5 CM"
+          },
+          {
+            "CILFModel": "V320i-5 IM",
+            "DisplayModel": "V320i-5 IM"
+          }
+        ]
+      },
+      {
+        "CILFRange": "Mx-Series",
+        "DisplayRange": "Mx-Series (M-Series compatible)",
+        "Model": [
+          {
+            "CILFModel": "Mx230i 12",
+            "DisplayModel": "Mx-Series 12 dot (300 dpi)"
+          },
+          {
+            "CILFModel": "Mx200 8",
+            "DisplayModel": "Mx-Series 8 dot (200 dpi)"
+          }
+        ]
+      },
+      {
+        "CILFRange": "Ux-Series",
+        "DisplayRange": "Ux-Series",
+        "Model": [
+          {
+            "CILFModel": "Ux360i HS",
+            "DisplayModel": "Ux360i HS"
+          }
+        ]
+      }
+    ]
+  }
+  
