@@ -1,6 +1,0 @@
-{
-  "baseUrl": "http://localhost:8080",
-  "apiToken": "<MY_TOKEN>",
-  "defaultTimeout": 300,
-  "logMaxAgeHours": 4
-}
